@@ -1,0 +1,324 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|ProyectoWeb_SeminarioSW||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|d:\\sistemas\\proyectoweb_seminariosw\\proyectoweb_seminariosw\\agregar_sucursales.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|solutionrelative:proyectoweb_seminariosw\\agregar_sucursales.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|D:\\Sistemas\\ProyectoWeb_SeminarioSW\\proyectoweb_seminariosw\\modificar_sucursal.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|solutionrelative:proyectoweb_seminariosw\\modificar_sucursal.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|D:\\Sistemas\\ProyectoWeb_SeminarioSW\\proyectoweb_seminariosw\\modificar_producto.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|solutionrelative:proyectoweb_seminariosw\\modificar_producto.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|D:\\Sistemas\\ProyectoWeb_SeminarioSW\\proyectoweb_seminariosw\\modificar_sucursal.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|solutionrelative:proyectoweb_seminariosw\\modificar_sucursal.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|D:\\Sistemas\\ProyectoWeb_SeminarioSW\\proyectoweb_seminariosw\\modificar_producto.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|solutionrelative:proyectoweb_seminariosw\\modificar_producto.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|D:\\Sistemas\\ProyectoWeb_SeminarioSW\\proyectoweb_seminariosw\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|solutionrelative:proyectoweb_seminariosw\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|D:\\Sistemas\\ProyectoWeb_SeminarioSW\\proyectoweb_seminariosw\\agregar_sucursales.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|solutionrelative:proyectoweb_seminariosw\\agregar_sucursales.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|D:\\Sistemas\\ProyectoWeb_SeminarioSW\\proyectoweb_seminariosw\\sucursales.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|solutionrelative:proyectoweb_seminariosw\\sucursales.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|D:\\Sistemas\\ProyectoWeb_SeminarioSW\\proyectoweb_seminariosw\\agregar_productos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|solutionrelative:proyectoweb_seminariosw\\agregar_productos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|D:\\Sistemas\\ProyectoWeb_SeminarioSW\\proyectoweb_seminariosw\\agregar_productos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|solutionrelative:proyectoweb_seminariosw\\agregar_productos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|D:\\Sistemas\\ProyectoWeb_SeminarioSW\\proyectoweb_seminariosw\\productos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|solutionrelative:proyectoweb_seminariosw\\productos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|D:\\Sistemas\\ProyectoWeb_SeminarioSW\\proyectoweb_seminariosw\\sucursales.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|solutionrelative:proyectoweb_seminariosw\\sucursales.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|D:\\Sistemas\\ProyectoWeb_SeminarioSW\\proyectoweb_seminariosw\\productos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|solutionrelative:proyectoweb_seminariosw\\productos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|D:\\Sistemas\\ProyectoWeb_SeminarioSW\\proyectoweb_seminariosw\\modificar_producto.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|solutionrelative:proyectoweb_seminariosw\\modificar_producto.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|D:\\Sistemas\\ProyectoWeb_SeminarioSW\\proyectoweb_seminariosw\\site.mobile.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|solutionrelative:proyectoweb_seminariosw\\site.mobile.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|D:\\Sistemas\\ProyectoWeb_SeminarioSW\\proyectoweb_seminariosw\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|solutionrelative:proyectoweb_seminariosw\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|D:\\Sistemas\\ProyectoWeb_SeminarioSW\\proyectoweb_seminariosw\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{4D750A96-F6F2-4225-80EC-31822F95FA7E}|ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj|solutionrelative:proyectoweb_seminariosw\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Productos.aspx.cs",
+              "DocumentMoniker": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Productos.aspx.cs",
+              "RelativeDocumentMoniker": "ProyectoWeb_SeminarioSW\\Productos.aspx.cs",
+              "ToolTip": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Productos.aspx.cs",
+              "RelativeToolTip": "ProyectoWeb_SeminarioSW\\Productos.aspx.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAuwGIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T02:08:29.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Agregar_Productos.aspx.cs",
+              "DocumentMoniker": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Agregar_Productos.aspx.cs",
+              "RelativeDocumentMoniker": "ProyectoWeb_SeminarioSW\\Agregar_Productos.aspx.cs",
+              "ToolTip": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Agregar_Productos.aspx.cs",
+              "RelativeToolTip": "ProyectoWeb_SeminarioSW\\Agregar_Productos.aspx.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwB8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T00:02:09.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Site.Master",
+              "DocumentMoniker": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Site.Master",
+              "RelativeDocumentMoniker": "ProyectoWeb_SeminarioSW\\Site.Master",
+              "ToolTip": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Site.Master",
+              "RelativeToolTip": "ProyectoWeb_SeminarioSW\\Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-31T00:29:14.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Modificar_Producto.aspx.cs",
+              "DocumentMoniker": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Modificar_Producto.aspx.cs",
+              "RelativeDocumentMoniker": "ProyectoWeb_SeminarioSW\\Modificar_Producto.aspx.cs",
+              "ToolTip": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Modificar_Producto.aspx.cs",
+              "RelativeToolTip": "ProyectoWeb_SeminarioSW\\Modificar_Producto.aspx.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAwE8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T00:04:00.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Agregar_Sucursales.aspx.cs",
+              "DocumentMoniker": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Agregar_Sucursales.aspx.cs",
+              "RelativeDocumentMoniker": "ProyectoWeb_SeminarioSW\\Agregar_Sucursales.aspx.cs",
+              "ToolTip": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Agregar_Sucursales.aspx.cs",
+              "RelativeToolTip": "ProyectoWeb_SeminarioSW\\Agregar_Sucursales.aspx.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAvwCMAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T03:33:46.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProyectoWeb_SeminarioSW",
+              "DocumentMoniker": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj",
+              "RelativeDocumentMoniker": "ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj",
+              "ToolTip": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj",
+              "RelativeToolTip": "ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-31T02:15:39.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Modificar_Sucursal.aspx.cs",
+              "DocumentMoniker": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Modificar_Sucursal.aspx.cs",
+              "RelativeDocumentMoniker": "ProyectoWeb_SeminarioSW\\Modificar_Sucursal.aspx.cs",
+              "ToolTip": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Modificar_Sucursal.aspx.cs",
+              "RelativeToolTip": "ProyectoWeb_SeminarioSW\\Modificar_Sucursal.aspx.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAgwE8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T04:19:44.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Modificar_Sucursal.aspx",
+              "DocumentMoniker": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Modificar_Sucursal.aspx",
+              "RelativeDocumentMoniker": "ProyectoWeb_SeminarioSW\\Modificar_Sucursal.aspx",
+              "ToolTip": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Modificar_Sucursal.aspx",
+              "RelativeToolTip": "ProyectoWeb_SeminarioSW\\Modificar_Sucursal.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-11T04:18:40.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Sucursales.aspx.cs",
+              "DocumentMoniker": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Sucursales.aspx.cs",
+              "RelativeDocumentMoniker": "ProyectoWeb_SeminarioSW\\Sucursales.aspx.cs",
+              "ToolTip": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Sucursales.aspx.cs",
+              "RelativeToolTip": "ProyectoWeb_SeminarioSW\\Sucursales.aspx.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T03:11:38.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Modificar_Producto.aspx",
+              "DocumentMoniker": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Modificar_Producto.aspx",
+              "RelativeDocumentMoniker": "ProyectoWeb_SeminarioSW\\Modificar_Producto.aspx",
+              "ToolTip": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Modificar_Producto.aspx",
+              "RelativeToolTip": "ProyectoWeb_SeminarioSW\\Modificar_Producto.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-06T23:35:30.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Agregar_Sucursales.aspx",
+              "DocumentMoniker": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Agregar_Sucursales.aspx",
+              "RelativeDocumentMoniker": "ProyectoWeb_SeminarioSW\\Agregar_Sucursales.aspx",
+              "ToolTip": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Agregar_Sucursales.aspx",
+              "RelativeToolTip": "ProyectoWeb_SeminarioSW\\Agregar_Sucursales.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-11T03:32:02.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Sucursales.aspx",
+              "DocumentMoniker": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Sucursales.aspx",
+              "RelativeDocumentMoniker": "ProyectoWeb_SeminarioSW\\Sucursales.aspx",
+              "ToolTip": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Sucursales.aspx",
+              "RelativeToolTip": "ProyectoWeb_SeminarioSW\\Sucursales.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-11T03:08:03.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Agregar_Productos.aspx",
+              "DocumentMoniker": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Agregar_Productos.aspx",
+              "RelativeDocumentMoniker": "ProyectoWeb_SeminarioSW\\Agregar_Productos.aspx",
+              "ToolTip": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Agregar_Productos.aspx",
+              "RelativeToolTip": "ProyectoWeb_SeminarioSW\\Agregar_Productos.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-31T01:27:06.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Productos.aspx",
+              "DocumentMoniker": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Productos.aspx",
+              "RelativeDocumentMoniker": "ProyectoWeb_SeminarioSW\\Productos.aspx",
+              "ToolTip": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Productos.aspx",
+              "RelativeToolTip": "ProyectoWeb_SeminarioSW\\Productos.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-31T01:38:36.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Modificar_Producto.aspx.designer.cs",
+              "DocumentMoniker": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Modificar_Producto.aspx.designer.cs",
+              "RelativeDocumentMoniker": "ProyectoWeb_SeminarioSW\\Modificar_Producto.aspx.designer.cs",
+              "ToolTip": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Modificar_Producto.aspx.designer.cs",
+              "RelativeToolTip": "ProyectoWeb_SeminarioSW\\Modificar_Producto.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T00:40:16.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Site.Mobile.Master",
+              "DocumentMoniker": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Site.Mobile.Master",
+              "RelativeDocumentMoniker": "ProyectoWeb_SeminarioSW\\Site.Mobile.Master",
+              "ToolTip": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Site.Mobile.Master",
+              "RelativeToolTip": "ProyectoWeb_SeminarioSW\\Site.Mobile.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-31T01:47:13.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Web.config",
+              "RelativeDocumentMoniker": "ProyectoWeb_SeminarioSW\\Web.config",
+              "ToolTip": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Web.config",
+              "RelativeToolTip": "ProyectoWeb_SeminarioSW\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAADYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-31T00:25:33.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Default.aspx",
+              "RelativeDocumentMoniker": "ProyectoWeb_SeminarioSW\\Default.aspx",
+              "ToolTip": "D:\\Sistemas\\ProyectoWeb_SeminarioSW\\ProyectoWeb_SeminarioSW\\Default.aspx",
+              "RelativeToolTip": "ProyectoWeb_SeminarioSW\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-31T00:29:59.057Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
